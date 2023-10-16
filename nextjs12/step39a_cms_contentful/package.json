@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "generate:types": "contentful-typescript-codegen --output src/@types/contentful.d.ts",
-    "build:prod": "npm run generate:types && next build && next export"
+    "build:prod": "node init && npm run generate:types && next build && next export"
   },
   "dependencies": {
     "next": "12.2.2",

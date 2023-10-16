@@ -5,9 +5,9 @@
   "scripts": {
     "flask-dev": "pip install -r requirements.txt && python -m flask --app api/index run -p 8000 --reload",
     "next-dev": "next dev",
-    "dev": "concurrently \"npm run next-dev\" \"npm run flask-dev\"",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && concurrently \"npm run next-dev\" \"npm run flask-dev\"",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
